@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+}
+
+.container {
+  text-align: center;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  width: 240px;
+  padding: 12px 15px;
+  font-size: 18px;
+  border: 2px solid #007bff;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #0056b3;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #555;
+}
